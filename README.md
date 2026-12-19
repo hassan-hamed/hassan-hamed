@@ -157,7 +157,7 @@ class Me(HH):
   <img align="left" alt="Twitter or X" width="125" height="75" src="icons/x-icon.svg" />
 </a>
  <!----------------------------------->
-<a href="https://hassanhamedportofolio.kesug.com/?i=2">
+<a href="https://hassan-hamed.github.io/">
   <img align="left" alt="MY Web" width="125" height="75" src="icons/web-icon.svg" />
 </a>
  <!----------------------------------->
