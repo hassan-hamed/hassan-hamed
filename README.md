@@ -2,7 +2,7 @@
 
 ### « اللهم صلِّ وسلم على نبينا محمد » ﷺ
 
-# Hi, I'm Hassan Hamed 👋
+# Hi, I'm Hassan Hamed 
 
 <img src="icons/dev-working_rounded.gif" alt="Workspace" width="65%" />
 
