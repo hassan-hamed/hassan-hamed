@@ -1,181 +1,114 @@
-```« اللهم صلِّ وسلم على نبينا محمد » ﷺ ```
-# Hi , I'm Hassan 
-<!-----
-<div align="center" >
- <img src="icons/im-hassan-hamed.gif" alt="Workspace"  width="100%"/><br> 
-</div>
------->
 <div align="center">
-<!-- <img height="300" width="700" alt="GIF" align="center" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExbGtseXN4ZDVhZzdzMnlxdjdveDhvY2pueHZ6d203a2JodmZkOW5vcSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/zwPRprvrP4Lm0/giphy.gif">
-  -->
- <img src="icons/dev-working_rounded.gif" alt="Workspace"  width="65%"/><br> 
 
-</div>
-<div align="center" >
-<div align="center" >
+### « اللهم صلِّ وسلم على نبينا محمد » ﷺ
+
+# Hi, I'm Hassan Hamed 👋
+
+<img src="icons/dev-working_rounded.gif" alt="Workspace" width="65%" />
+
+<br/><br/>
 
 **Code Cycle**
 
-</div>
-<img src="icons/gifs/Face with Spiral Eyes.png" width="10%" alt="Broken system!"/>
+<img src="icons/gifs/Face with Spiral Eyes.png" width="10%" alt="Broken system!" />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<img src="icons/gifs/Relieved Face.png" width="10%" alt="It's working!"/>
+<img src="icons/gifs/Relieved Face.png" width="10%" alt="It's working!" />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<img src="icons/gifs/Astonished Face.png" width="10%" alt="It's working but you don't know how!"/><br>
+<img src="icons/gifs/Astonished Face.png" width="10%" alt="It's working but you don't know how!" />
 
 </div>
 
-</br>
+---
 
-# About ME 💬 :
-### I'm a Physics & Computer Science graduate 🎓
--  <img alt="GIF" src="icons/gifs/dev-working_rounded.gif" width="25" /> &nbsp; I’m currently learning **Data Science**. <img align="right" src="icons/gifs/Penguin.png" alt="Penguin" width="15%" /><br>
-- <img src="icons/gifs/hyperkitty.gif" width="20" />&nbsp;&nbsp;&nbsp; I like exploring . <br>
-- <img src="icons/gifs/message.gif" width="25" />&nbsp;&nbsp; Ask me about **Anime, Movies, or anything**. <br>
-- <img src="icons/gifs/letterbox.gif" width="25" /> &nbsp; Find me on Telegram : **[Hassan Hamed](https://t.me/hassan_hamed_h3)**<br>
-- &nbsp;&nbsp;<img src="icons/gifs/lightning.gif" width="12" />&nbsp;&nbsp;&nbsp;&nbsp;Fun fact : Banging your head against a wall for one hour burns **150 calories**.<br>
-<!-------------------------------------------------------------------------------------------------------->
+## 💬 About Me
 
-</br>
-<!-- <img height="300" width="22%" alt="GIF" align="right" src="icons/l2.gif"> -->
-<!-------------------------------------------------------------------------------------------------------->
-<!-- <img height="300" width="25%" alt="GIF" align="center" src="icons/L.gif"> -->
-<!-------------------------------------------->
-<!-- <img height="400" width="50%" alt="GIF" align="left" src="icons/killua.gif">
-<img height="500" width="50%" alt="GIF" align="right" src="icons/levi.gif"> -->
-<!-------------------------------------------->
+### Physics & Computer Science Graduate 🎓
+
+<img align="right" src="icons/gifs/Penguin.png" alt="Penguin" width="15%" />
+
+- <img alt="Working" src="icons/gifs/dev-working_rounded.gif" width="22" /> &nbsp; Currently focused on **Data Science** and **Python Development**.
+- <img alt="Exploring" src="icons/gifs/hyperkitty.gif" width="20" /> &nbsp; Passionate about exploring new tools, graphics, and analytical problem-solving.
+- <img alt="Chat" src="icons/gifs/message.gif" width="22" /> &nbsp; Ask me about **Data Science, Anime, Movies, or anything tech**.
+- <img alt="Telegram" src="icons/gifs/letterbox.gif" width="22" /> &nbsp; Find me on Telegram: **[Hassan Hamed](https://t.me/hassan_hamed_h3)**
+- <img alt="Fun fact" src="icons/gifs/lightning.gif" width="12" /> &nbsp; Fun fact: Banging your head against a wall for one hour burns **150 calories**.
 
 ```python
-# I learned
 class Me(HH):
     learned = {
-        "ProgramingLanguages": {"Python","Wolfram", "HTML"},
-        "Python Libraries": {"NumPy","Pandas", "SQlite", "Matplotlib", "Seaborn","Plotly"},
-        "OtherLanguages": {"Markdown","Excel","Word","LaTeX", "Bash", "Json"},
-        "Database": {"Sqlite", "Ms-Sql"},
-        "Editors": {"Vscode", "Overlaef","Wolfram Mathematica","DB Browser"},
+        "ProgrammingLanguages": {"Python", "Wolfram", "HTML", "CSS", "JavaScript"},
+        "PythonLibraries": {"NumPy", "Pandas", "Matplotlib", "Seaborn", "Plotly", "Pygame", "PyCairo", "SQLite"},
+        "OtherToolsAndMarkup": {"Markdown", "Excel", "Word", "LaTeX", "Bash", "JSON"},
+        "Databases": {"SQLite", "MS-SQL"},
+        "Editors": {"VS Code", "Overleaf", "Wolfram Mathematica", "DB Browser"},
         "Platforms": {"Windows"},
-        "OtherTools": {"Git", "GitHub"},
+        "VersionControl": {"Git", "GitHub"},
     }
 ```
 
+<div align="center">
 <table>
   <tr>
-    <td>
-      <img height="400" width="100%" alt="Killua GIF" src="icons/killua.gif">
-    </td>
-    <td>
-      <img height="400" width="100%" alt="Levi GIF" src="icons/levi.gif">
-    </td>
+    <td><img height="360" alt="Killua GIF" src="icons/killua.gif" /></td>
+    <td><img height="360" alt="Levi GIF" src="icons/levi.gif" /></td>
   </tr>
 </table>
-<!-------------------------------------------->
-<!-- <img height="400" width="500" alt="GIF" align="right" src="icons/1936.gif"> -->
-<!-------------------------------------------->
-<!-- <img height="300" width="700" alt="GIF" align="center" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExbGtseXN4ZDVhZzdzMnlxdjdveDhvY2pueHZ6d203a2JodmZkOW5vcSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/zwPRprvrP4Lm0/giphy.gif"> -->
-<!--
-```python
-# I learned
-class Me(HH):
-    learned = {
-        "ProgramingLanguages": {"Python","Wolfram", "HTML"},
-        "Python Libraries": {"NumPy","Pandas", "SQlite", "Matplotlib", "Seaborn","Plotly"},
-        "OtherLanguages": {"Markdown","Excel","Word","LaTeX", "Bash", "Json"},
-        "Database": {"Sqlite", "Ms-Sql"},
-        "Editors": {"Vscode", "Overlaef","Wolfram Mathematica","DB Browser"},
-        "Platforms": {"Windows"},
-        "OtherTools": {"Git", "GitHub"},
-    }
-```
----->
-
-# 🛠:
-
-<p align="center">
-<!-- For more icons please follow  https://github.com/MikeCodesDotNET/ColoredBadges -->
-
- <img src="icons/Python-Dark.svg" alt="python" width="80" height="50">
- <!-------------------------------------->
- <img src="icons/Matplotlib.svg" alt="Matplotlib" width="80" height="50">
- <!-------------------------------------->
- <img src="icons/NumPy.svg" alt="Numppy" width="80" height="50">
- <!-------------------------------------->
- <img src="icons/Pandas.svg" alt="Pandas" width="80" height="50">
- <!-------------------------------------->
- <img src="icons/SQLite.svg" alt="SQLite" width="80" height="50">
- <!-------------------------------------->
- <img src="icons/HTML5.svg" alt="HTML" width="70" height="50">
- <!-------------------------------------->
- <img src="icons/SQL Developer.svg" alt="SQLDeveloper" width="80" height="50">
- <!-------------------------------------->
- <img src="icons/Git.svg" alt="git" width="80" height="50">
- <!-------------------------------------->
- <img src="icons/Github-Dark.svg" alt="github" width="80" height="50">
- <!-------------------------------------->
- <img src="icons/GithubActions-Dark.svg" alt="GithubActions" width="80" height="50">
- <!-------------------------------------->
- <img src="icons/LaTeX-Dark.svg" alt="LaTeX" width="80" height="50">
- <!-------------------------------------->
- <img src="icons/Markdown-Dark.svg" alt="Markdown" width="80" height="50">
- <!-------------------------------------
- <img src="icons/VSCode-Dark.svg" alt="VSCode" width="80" height="50">
---------------------------------------
- <img src="icons/Gmail-Dark.svg" alt="Gmail" width="80" height="50">
------------------------------------>
-
-</br>
-<img src="icons/datascience.png" alt="datascience" width="180" height="50">
-<img src="icons/visualstudio_code.png" alt="visualstudio_code" width="240" height="50">
-<img src="icons/bash.png" alt="bash" width="100" height="50">
-<img src="icons/pc.png" alt="pc" width="100" height="50">
-</p>
-
-</br>
-
-# Contact Me :
-
-**If you want to reach out to me about anything , a question, collaboration, just to talk about Data Science , feel free to ping me** 😉.
-
-<!--- **Click To Go ↓** -->
-<strong><ins>Click</ins></strong> To Go ↓
-<p>
-<a href="https://mail.google.com/mail/?view=cm&fs=1&to=hassan.hamed.mail@gmail.com" target="_blank">
- <img align="left" alt="Gmail" width="125" height="75" src="icons/Gmail-Dark.svg" />
-</a>
- <!----------------------------------->
- <!----------------------------------
-<a href="link here">
-  <img align="left" alt="Linkedin" width="125" height="75" src="icons/Facebook.svg" />
-</a>
- ->
- <!----------------------------------->
-<a href="https://www.linkedin.com/in/hassan-hamed-profile">
-  <img align="left" alt="Linkedin" width="125" height="75" src="icons/LinkedIn.svg" />
-</a>
- <!----------------------------------->
-<a href="https://x.com/hassan_hamed_x">
-  <img align="left" alt="Twitter or X" width="125" height="75" src="icons/x-icon.svg" />
-</a>
- <!----------------------------------->
-<a href="https://hassan-hamed.github.io/">
-  <img align="left" alt="MY Web" width="125" height="75" src="icons/web-icon.svg" />
-</a>
- <!----------------------------------->
-</p>
-
-</br>
-</br>
-</br>
-
-<!-- <p align="center" >  
-  <a href="https://github.com/anuraghazra/github-readme-stats"> 
-<img  src="https://github-readme-stats.vercel.app/api?username=hassan-hamed&&show_icons=true&theme=radical"/> -->
-  </a>
-</p>
-
-
-
- 
 </div>
 
+---
 
+## 🚀 Featured Projects
+
+| Project | Description | Stack |
+| :--- | :--- | :--- |
+| **[Spider-Clock](https://github.com/hassan-hamed/Spider-Clock)** | Interactive steampunk mechanical desktop clock with SVG Bezier gears, 5 themes, procedural NumPy audio, alarm & timer. | `Python` `Pygame` `PyCairo` `NumPy` |
+| **[Qr-Generator](https://github.com/hassan-hamed/Qr-Generator)** | Desktop GUI application for generating and saving student/ID QR codes as PNG images. | `Python` `Tkinter` `qrcode` |
+| **[Data-Science](https://github.com/hassan-hamed/Data-Science)** | Curated practice datasets (`CSV`, `XLSX`, `TXT`, `ZIP`) for data analysis and Pandas exercises. | `Data Science` `Pandas` `NumPy` |
+| **[h_for_fun](https://github.com/hassan-hamed/h_for_fun)** | Interactive dark-themed HTML5 Canvas visual experiments and QR code art. | `HTML5` `CSS3` `JavaScript` |
+| **[Portfolio Website](https://hassan-hamed.github.io/)** | Personal portfolio showcasing education, skills, and projects ([Repo](https://github.com/hassan-hamed/hassan-hamed.github.io)). | `HTML5` `CSS3` `JavaScript` |
+
+---
+
+## 🛠 Tech Stack & Tools
+
+<p align="center">
+  <img src="icons/Python-Dark.svg" alt="Python" width="75" height="50" />
+  <img src="icons/NumPy.svg" alt="NumPy" width="75" height="50" />
+  <img src="icons/Pandas.svg" alt="Pandas" width="75" height="50" />
+  <img src="icons/Matplotlib.svg" alt="Matplotlib" width="75" height="50" />
+  <img src="icons/SQLite.svg" alt="SQLite" width="75" height="50" />
+  <img src="icons/SQL Developer.svg" alt="SQL Developer" width="75" height="50" />
+  <img src="icons/HTML5.svg" alt="HTML5" width="70" height="50" />
+  <img src="icons/Git.svg" alt="Git" width="75" height="50" />
+  <img src="icons/Github-Dark.svg" alt="GitHub" width="75" height="50" />
+  <img src="icons/GithubActions-Dark.svg" alt="GitHub Actions" width="75" height="50" />
+  <img src="icons/LaTeX-Dark.svg" alt="LaTeX" width="75" height="50" />
+  <img src="icons/Markdown-Dark.svg" alt="Markdown" width="75" height="50" />
+  <br/><br/>
+  <img src="icons/datascience.png" alt="Data Science" width="180" height="50" />
+  <img src="icons/visualstudio_code.png" alt="VS Code" width="230" height="50" />
+  <img src="icons/bash.png" alt="Bash" width="100" height="50" />
+  <img src="icons/pc.png" alt="PC" width="100" height="50" />
+</p>
+
+---
+
+## 📬 Contact Me
+
+**If you want to reach out about a question, collaboration, or just to talk about Data Science, feel free to ping me** 😉
+
+<strong><ins>Click</ins></strong> to connect ↓
+
+<p>
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=hassan.hamed.mail@gmail.com" target="_blank">
+    <img alt="Gmail" width="120" height="72" src="icons/Gmail-Dark.svg" />
+  </a>
+  <a href="https://www.linkedin.com/in/hassan-hamed-profile" target="_blank">
+    <img alt="LinkedIn" width="120" height="72" src="icons/LinkedIn.svg" />
+  </a>
+  <a href="https://x.com/hassan_hamed_x" target="_blank">
+    <img alt="X / Twitter" width="120" height="72" src="icons/x-icon.svg" />
+  </a>
+  <a href="https://hassan-hamed.github.io/" target="_blank">
+    <img alt="Portfolio Website" width="120" height="72" src="icons/web-icon.svg" />
+  </a>
+</p>
